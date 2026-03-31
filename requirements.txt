@@ -1,0 +1,27 @@
+# Smart SOS - System & Software Requirements
+
+## 🖥️ Development Environment
+- **Operating System:** Windows 10/11, macOS, or Linux.
+- **IDE:** Android Studio Iguana (2023.3.1) or newer.
+- **JDK:** Java Development Kit (JDK) 17.
+- **Gradle:** Version 8.0 or newer.
+- **Kotlin:** Version 1.9.0 or newer.
+
+## 📱 Hardware & OS (Target Device)
+- **Minimum Android Version:** Android 8.0 (API Level 26 - Oreo).
+- **Target Android Version:** Android 14 (API Level 34).
+- **Required Sensors/Hardware:**
+    - GPS / Location Services.
+    - Microphone (for Distress Detection).
+    - SIM Card (for SMS Fallback).
+    - Internet Connection (for Cloud Alerts).
+
+## 🔑 External Services
+- **Firebase Account:** Required for cloud logging and real-time alerts.
+- **Google Play Services:** Required for location and maps integration.
+
+## 📦 Core Dependencies (Managed via Gradle)
+- Jetpack Compose (Material 3)
+- Firebase BOM (32.8.1)
+- Google Play Services Location (21.3.0)
+- Kotlin Coroutines & Lifecycle KTX
